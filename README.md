@@ -1,12 +1,12 @@
-# [Your Name] | Portfolio
+# Amanee Patterson | Portfolio
 
 A personal portfolio website with an About page, a Resume, and a creative Portfolio.
 
-Live site: https://YOUR-USERNAME.github.io/portfolio/
+Live site: https://apattersona.github.io/REPO-NAME/
 
 ## Pages
 - `index.html`: About
 - `resume.html`: Resume
-- `portfolio.html`: Creative portfolio
+- `portfolio.html`: Portfolio
 
 Built with HTML and CSS.
