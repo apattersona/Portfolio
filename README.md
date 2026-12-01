@@ -1,4 +1,4 @@
-# Amanee Patterson | Portfolio
+# [Your Name] | Portfolio
 
 A personal portfolio website with an About page, a Resume, and a creative Portfolio.
 
